@@ -2,7 +2,7 @@ Welcome to the Cache wiki!
 
 [MVP Feature List]()
 
-[Database Schema]()
+[Database Schema](https://github.com/tristan-88/Cache/wiki/Database-Schema)
 
 [Frontend Routes]()
 
