@@ -8,6 +8,6 @@ Welcome to the Cache wiki!
 
 [API Routes]()
 
-[Mock Up]()
+[Mock Up](https://github.com/tristan-88/Cache/wiki/Mock-Up)
 
 [User Stories]()
