@@ -10,4 +10,4 @@ Welcome to the Cache wiki!
 
 [Mock Up](https://github.com/tristan-88/Cache/wiki/Mock-Up)
 
-[User Stories]()
+[User Stories](https://github.com/tristan-88/Cache/wiki/User-Stories)
