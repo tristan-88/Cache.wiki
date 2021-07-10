@@ -6,7 +6,7 @@ Welcome to the Cache wiki!
 
 [Frontend Routes]()
 
-[API Routes]()
+[API Routes](https://github.com/tristan-88/Cache/wiki/API-Routes)
 
 [Mock Up](https://github.com/tristan-88/Cache/wiki/Mock-Up)
 
