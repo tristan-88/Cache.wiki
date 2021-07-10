@@ -4,7 +4,7 @@ Welcome to the Cache wiki!
 
 [Database Schema](https://github.com/tristan-88/Cache/wiki/Database-Schema)
 
-[Frontend Routes]()
+[Frontend Routes](https://github.com/tristan-88/Cache/wiki/Frontend-Routes)
 
 [API Routes](https://github.com/tristan-88/Cache/wiki/API-Routes)
 
